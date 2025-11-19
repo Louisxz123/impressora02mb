@@ -1,0 +1,1 @@
+O código tem o objetivo de se conectar a uma impressora de notas fiscais e um sistema de gaveta onde ele utiliza de um menu para se conectar, configurar conexão, fazer varios tipos de impressão, emitir um sinal sonoro e abrir a gaveta.
